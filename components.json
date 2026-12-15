@@ -833,7 +833,7 @@
         ],
         "skywalking_encoding": [
           {
-            "from": "v0.135.0"
+            "from": "v0.132.0"
           }
         ],
         "storage": [
@@ -2031,7 +2031,7 @@
         "sapm": [
           {
             "from": "v0.42.0",
-            "to": "v0.131.0"
+            "to": "v0.132.0"
           }
         ],
         "signalfx": [
