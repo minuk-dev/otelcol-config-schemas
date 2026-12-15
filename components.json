@@ -27,6 +27,11 @@
             "from": "v0.73.0"
           }
         ],
+        "grafana_cloud": [
+          {
+            "from": "v0.162.0"
+          }
+        ],
         "grafanacloud": [
           {
             "from": "v0.98.0"
@@ -369,12 +374,13 @@
           },
           {
             "from": "v0.123.0",
-            "to": "v0.130.0"
+            "to": "v0.130.1"
           }
         ],
         "mezmo": [
           {
-            "from": "v0.67.0"
+            "from": "v0.67.0",
+            "to": "v0.160.0"
           }
         ],
         "newrelic": [
@@ -391,7 +397,7 @@
         "opencensus": [
           {
             "from": "v0.42.0",
-            "to": "v0.130.0"
+            "to": "v0.131.0"
           }
         ],
         "opensearch": [
@@ -542,7 +548,7 @@
         ],
         "tinybird": [
           {
-            "from": "v0.135.0"
+            "from": "v0.131.0"
           }
         ],
         "zipkin": [
@@ -631,7 +637,7 @@
         ],
         "cgroupruntime": [
           {
-            "from": "v0.135.0"
+            "from": "v0.133.0"
           }
         ],
         "collector": [
@@ -642,7 +648,7 @@
         ],
         "datadog": [
           {
-            "from": "v0.130.0"
+            "from": "v0.129.0"
           }
         ],
         "db_storage": [
@@ -689,7 +695,7 @@
         ],
         "googlecloudlogentry_encoding": [
           {
-            "from": "v0.130.0"
+            "from": "v0.129.0"
           }
         ],
         "headers_setter": [
@@ -826,6 +832,11 @@
             "from": "v0.116.0"
           }
         ],
+        "sd_notify": [
+          {
+            "from": "v0.162.0"
+          }
+        ],
         "sigv4auth": [
           {
             "from": "v0.67.0"
@@ -833,7 +844,7 @@
         ],
         "skywalking_encoding": [
           {
-            "from": "v0.135.0"
+            "from": "v0.132.0"
           }
         ],
         "storage": [
@@ -849,7 +860,7 @@
         ],
         "text_encoding": [
           {
-            "from": "v0.135.0"
+            "from": "v0.131.0"
           }
         ],
         "zipkin_encoding": [
@@ -864,6 +875,11 @@
         ]
       },
       "processor": {
+        "adaptive_tail_sampling": [
+          {
+            "from": "v0.163.0"
+          }
+        ],
         "attributes": [
           {
             "from": "v0.42.0"
@@ -969,7 +985,7 @@
         ],
         "isolationforest": [
           {
-            "from": "v0.135.0"
+            "from": "v0.133.0"
           }
         ],
         "k8s_attributes": [
@@ -1096,6 +1112,11 @@
           {
             "from": "v0.77.0",
             "to": "v0.77.0"
+          }
+        ],
+        "rolling_span_latency": [
+          {
+            "from": "v0.163.0"
           }
         ],
         "routing": [
@@ -1229,6 +1250,11 @@
         "aws_lambda": [
           {
             "from": "v0.152.0"
+          }
+        ],
+        "aws_s3": [
+          {
+            "from": "v0.162.0"
           }
         ],
         "awscloudwatch": [
@@ -1377,6 +1403,9 @@
           {
             "from": "v0.42.0",
             "to": "v0.43.1"
+          },
+          {
+            "from": "v0.163.0"
           }
         ],
         "couchdb": [
@@ -1546,6 +1575,11 @@
         "googlecloudpubsub": [
           {
             "from": "v0.67.0"
+          }
+        ],
+        "googlecloudpubsubpush": [
+          {
+            "from": "v0.163.0"
           }
         ],
         "googlecloudspanner": [
@@ -1861,13 +1895,14 @@
         ],
         "obi": [
           {
-            "from": "v0.156.0"
+            "from": "v0.156.0",
+            "to": "v0.162.0"
           }
         ],
         "opencensus": [
           {
             "from": "v0.42.0",
-            "to": "v0.130.0"
+            "to": "v0.131.0"
           }
         ],
         "oracledb": [
@@ -1949,7 +1984,7 @@
         ],
         "prometheusremotewrite": [
           {
-            "from": "v0.135.0"
+            "from": "v0.131.0"
           }
         ],
         "pulsar": [
@@ -2031,7 +2066,7 @@
         "sapm": [
           {
             "from": "v0.42.0",
-            "to": "v0.130.0"
+            "to": "v0.132.0"
           }
         ],
         "signalfx": [
@@ -2090,6 +2125,11 @@
         "sql_query": [
           {
             "from": "v0.159.0"
+          }
+        ],
+        "sql_server": [
+          {
+            "from": "v0.163.0"
           }
         ],
         "sqlquery": [
@@ -2199,7 +2239,8 @@
         ],
         "wavefront": [
           {
-            "from": "v0.42.0"
+            "from": "v0.42.0",
+            "to": "v0.161.0"
           }
         ],
         "webhook_event": [
@@ -2334,7 +2375,7 @@
         "opencensus": [
           {
             "from": "v0.40.0",
-            "to": "v0.130.0"
+            "to": "v0.131.0"
           }
         ],
         "otlp": [
@@ -2527,7 +2568,7 @@
         "opencensus": [
           {
             "from": "v0.40.0",
-            "to": "v0.130.0"
+            "to": "v0.131.0"
           }
         ],
         "otlp": [
@@ -2708,7 +2749,7 @@
         ],
         "cgroupruntime": [
           {
-            "from": "v0.135.0"
+            "from": "v0.133.0"
           }
         ],
         "file_storage": [
@@ -3013,7 +3054,7 @@
         "opencensus": [
           {
             "from": "v0.98.0",
-            "to": "v0.130.0"
+            "to": "v0.131.0"
           }
         ],
         "otelarrow": [
