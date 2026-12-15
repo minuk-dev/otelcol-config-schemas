@@ -631,7 +631,7 @@
         ],
         "cgroupruntime": [
           {
-            "from": "v0.135.0"
+            "from": "v0.133.0"
           }
         ],
         "collector": [
@@ -969,7 +969,7 @@
         ],
         "isolationforest": [
           {
-            "from": "v0.135.0"
+            "from": "v0.133.0"
           }
         ],
         "k8s_attributes": [
@@ -2708,7 +2708,7 @@
         ],
         "cgroupruntime": [
           {
-            "from": "v0.135.0"
+            "from": "v0.133.0"
           }
         ],
         "file_storage": [
