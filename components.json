@@ -642,7 +642,7 @@
         ],
         "datadog": [
           {
-            "from": "v0.130.0"
+            "from": "v0.129.0"
           }
         ],
         "db_storage": [
@@ -689,7 +689,7 @@
         ],
         "googlecloudlogentry_encoding": [
           {
-            "from": "v0.130.0"
+            "from": "v0.129.0"
           }
         ],
         "headers_setter": [
