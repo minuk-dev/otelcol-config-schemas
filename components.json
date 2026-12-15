@@ -875,6 +875,11 @@
         ]
       },
       "processor": {
+        "adaptive_tail_sampling": [
+          {
+            "from": "v0.163.0"
+          }
+        ],
         "attributes": [
           {
             "from": "v0.42.0"
@@ -1107,6 +1112,11 @@
           {
             "from": "v0.77.0",
             "to": "v0.77.0"
+          }
+        ],
+        "rolling_span_latency": [
+          {
+            "from": "v0.163.0"
           }
         ],
         "routing": [
@@ -1393,6 +1403,9 @@
           {
             "from": "v0.42.0",
             "to": "v0.43.1"
+          },
+          {
+            "from": "v0.163.0"
           }
         ],
         "couchdb": [
@@ -1562,6 +1575,11 @@
         "googlecloudpubsub": [
           {
             "from": "v0.67.0"
+          }
+        ],
+        "googlecloudpubsubpush": [
+          {
+            "from": "v0.163.0"
           }
         ],
         "googlecloudspanner": [
@@ -1877,7 +1895,8 @@
         ],
         "obi": [
           {
-            "from": "v0.156.0"
+            "from": "v0.156.0",
+            "to": "v0.162.0"
           }
         ],
         "opencensus": [
@@ -2106,6 +2125,11 @@
         "sql_query": [
           {
             "from": "v0.159.0"
+          }
+        ],
+        "sql_server": [
+          {
+            "from": "v0.163.0"
           }
         ],
         "sqlquery": [
