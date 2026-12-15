@@ -391,7 +391,7 @@
         "opencensus": [
           {
             "from": "v0.42.0",
-            "to": "v0.130.1"
+            "to": "v0.131.0"
           }
         ],
         "opensearch": [
@@ -542,7 +542,7 @@
         ],
         "tinybird": [
           {
-            "from": "v0.135.0"
+            "from": "v0.131.0"
           }
         ],
         "zipkin": [
@@ -849,7 +849,7 @@
         ],
         "text_encoding": [
           {
-            "from": "v0.135.0"
+            "from": "v0.131.0"
           }
         ],
         "zipkin_encoding": [
@@ -1867,7 +1867,7 @@
         "opencensus": [
           {
             "from": "v0.42.0",
-            "to": "v0.130.1"
+            "to": "v0.131.0"
           }
         ],
         "oracledb": [
@@ -1949,7 +1949,7 @@
         ],
         "prometheusremotewrite": [
           {
-            "from": "v0.135.0"
+            "from": "v0.131.0"
           }
         ],
         "pulsar": [
@@ -2031,7 +2031,7 @@
         "sapm": [
           {
             "from": "v0.42.0",
-            "to": "v0.130.1"
+            "to": "v0.131.0"
           }
         ],
         "signalfx": [
@@ -2334,7 +2334,7 @@
         "opencensus": [
           {
             "from": "v0.40.0",
-            "to": "v0.130.1"
+            "to": "v0.131.0"
           }
         ],
         "otlp": [
@@ -2527,7 +2527,7 @@
         "opencensus": [
           {
             "from": "v0.40.0",
-            "to": "v0.130.1"
+            "to": "v0.131.0"
           }
         ],
         "otlp": [
@@ -3013,7 +3013,7 @@
         "opencensus": [
           {
             "from": "v0.98.0",
-            "to": "v0.130.1"
+            "to": "v0.131.0"
           }
         ],
         "otelarrow": [
